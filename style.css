@@ -1,0 +1,311 @@
+
+/* GENERAL WEBSITE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff5f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADINGS */
+
+h1 {
+    color: #b04b69;
+    text-align: center;
+    font-size: 40px;
+}
+
+h2 {
+    color: #8f4059;
+}
+
+p {
+    color: #555555;
+    font-size: 17px;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #b04b69;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* LINKS */
+
+a {
+    color: #b04b69;
+    text-decoration: none;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #b04b69;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #8f4059;
+}
+
+/* HOME SECTION */
+
+#home {
+    background-color: #ffe4ec;
+    text-align: center;
+    padding: 90px 20px;
+    border-radius: 12px;
+    margin: 20px;
+}
+
+/* SHOP SECTION */
+
+#shop {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#shop h2 {
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* PRODUCT CARDS */
+
+.product-card {
+    background-color: white;
+    width: 250px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(176,75,105,0.2);
+}
+
+/* PRODUCT IMAGES */
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* PRODUCT NAMES */
+
+.product-card h3 {
+    color: #8f4059;
+    font-size: 20px;
+}
+
+/* PRODUCT BUTTONS */
+
+.product-card button {
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* ABOUT AND CONTACT */
+
+#about,
+#contact {
+    background-color: white;
+    margin: 20px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+/* SHOPPING CART */
+
+#cart {
+    background-color: #ffe4ec;
+    margin: 20px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+/* LESSON 9 - MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    /* Navigation */
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+        gap: 12px;
+    }
+
+    /* Home */
+
+    #home {
+        margin: 10px;
+        padding: 45px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    /* Products */
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    /* Other sections */
+
+    #about,
+    #contact,
+    #cart {
+        margin: 10px;
+        padding: 25px;
+    }
+
+}
+/* Search Box */
+
+#search {
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #b04b69;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* LESSON 13 - CHECKOUT DESIGN */
+
+#checkout {
+    background-color: white;
+    margin: 20px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#checkout-form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#checkout-form input,
+#checkout-form textarea {
+    padding: 12px;
+    border: 1px solid #d9a0b0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+#checkout-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#checkout-form button {
+    width: 100%;
+}
+
+/* LESSON 14 - FOOTER */
+
+.footer {
+    background-color: #8f4059;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 30px;
+}
+
+.footer h3 {
+    color: white;
+    font-size: 25px;
+}
+
+.footer p {
+    color: white;
+}
+
+.footer a {
+    color: #ffe4ec;
+}
+
+/* BACK TO TOP BUTTON */
+
+#top-button {
+    display: block;
+    margin: 20px auto;
+}
+
