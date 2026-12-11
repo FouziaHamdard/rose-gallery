@@ -6,159 +6,361 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Rose Gallery</title>
+    <title>Rose Gallery | Online Shopping Store</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
+    <!-- ANNOUNCEMENT BAR -->
 
-            <h2 class="logo">Rose Gallery</h2>
+    <div class="announcement-bar">
+        Welcome to Rose Gallery! Your little world of comfort and beauty.
+    </div>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#shop">Shop</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#cart">Cart</a></li>
-                <li><a href="#checkout">Checkout</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
 
-        </nav>
-    </header>
+    <!-- NAVIGATION BAR -->
 
-    <!-- Home Section -->
+    <nav class="navbar">
+
+        <h2 class="logo">🌹 Rose Gallery</h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#cart">Cart (<span id="nav-cart-count">0</span>)</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- HOME SECTION -->
+
     <section id="home">
 
         <h1>Welcome to Rose Gallery</h1>
 
         <p>Your little world of comfort and beauty.</p>
 
+        <p>
+            Discover beautiful scrunchies, lovely hair accessories
+            and comfortable sleepwear.
+        </p>
+
+        <a href="#shop">Shop Now</a>
+
     </section>
 
-    <!-- Shop Section -->
+
+    <!-- BENEFITS -->
+
+    <section id="benefits">
+
+        <h2>Why Choose Rose Gallery?</h2>
+
+        <div class="benefits">
+
+            <div>
+                <h3>🌸 Beautiful Designs</h3>
+                <p>Lovely products selected with care.</p>
+            </div>
+
+            <div>
+                <h3>💗 Comfort First</h3>
+                <p>Comfortable products for everyday use.</p>
+            </div>
+
+            <div>
+                <h3>🎀 Affordable Style</h3>
+                <p>Beauty and style at reasonable prices.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section id="categories">
+
+        <h2>Shop By Category</h2>
+
+        <p>Explore our beautiful collections.</p>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <h3>🎀 Scrunchies</h3>
+                <p>Beautiful hair scrunchies.</p>
+                <a href="#shop">Explore Collection</a>
+            </div>
+
+            <div class="category-card">
+                <h3>🌷 Sleepwear</h3>
+                <p>Soft and comfortable nightwear.</p>
+                <a href="#shop">Explore Collection</a>
+            </div>
+
+            <div class="category-card">
+                <h3>💕 Hair Accessories</h3>
+                <p>Accessories to complete your look.</p>
+                <a href="#shop">Explore Collection</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOP SECTION -->
+
     <section id="shop">
 
-    <h2>Our Collections</h2>
+        <h2>Our Beautiful Collection</h2>
 
-    <input
-        type="text"
-        id="search"
-        placeholder="Search products..."
-        onkeyup="searchProducts()"
-    >
+        <p>Find something special for yourself.</p>
 
-    <div class="products" id="product-list">
-
-    </div>
-
-</section>
-
-    <!-- About Section -->
-    <section id="about">
-
-        <h2>About Us</h2>
-
-        <p>Rose Gallery is an online fashion store.</p>
-
-        <p>We offer beautiful scrunchies and comfortable sleepwear.</p>
-
-    </section>
-
-    <!-- Shopping Cart -->
-    <section id="cart">
-
-    <h2>Shopping Cart</h2>
-
-    <div id="cart-items">
-        Your cart is empty.
-    </div>
-
-    <p>Items in Cart: <span id="cart-count">0</span></p>
-
-    <p>Total: Rs. <span id="cart-total">0</span></p>
-
-    <button onclick="clearCart()">Clear Cart</button>
-
-</section>
-
-<!-- Checkout Section -->
-
-<section id="checkout">
-
-    <h2>Checkout</h2>
-
-    <form id="checkout-form">
+        <!-- SEARCH -->
 
         <input
             type="text"
-            id="customer-name"
-            placeholder="Your Full Name"
-            required
+            id="search"
+            onkeyup="searchProducts()"
+            placeholder="Search for products..."
         >
 
-        <input
-            type="tel"
-            id="customer-phone"
-            placeholder="Your Phone Number"
-            required
-        >
+        <!-- CATEGORY FILTER BUTTONS -->
 
-        <textarea
-            id="customer-address"
-            placeholder="Your Delivery Address"
-            required
-        ></textarea>
+        <div class="category-filters">
 
-        <p>Order Total: Rs. <span id="checkout-total">0</span></p>
+            <button onclick="filterCategory('All')">
+                All Products
+            </button>
 
-        <button type="submit">Place Order</button>
+            <button onclick="filterCategory('Scrunchies')">
+                Scrunchies
+            </button>
 
-    </form>
+            <button onclick="filterCategory('Sleepwear')">
+                Sleepwear
+            </button>
 
-</section>
+            <button onclick="filterCategory('Hair Accessories')">
+                Hair Accessories
+            </button>
+
+        </div>
+
+        <!-- PRODUCTS WILL APPEAR HERE -->
+
+        <div class="products" id="product-list"></div>
+
+    </section>
 
 
-    <!-- Contact Section -->
+    <!-- PROMOTION -->
+
+    <section class="promo-banner">
+
+        <h2>A Little Beauty Goes a Long Way!</h2>
+
+        <p>Make your everyday moments more beautiful with Rose Gallery.</p>
+
+        <a href="#shop">Explore Products</a>
+
+    </section>
+
+
+    <!-- ABOUT US -->
+
+    <section id="about">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Rose Gallery is an online fashion store created for people
+            who love beauty, comfort and simple elegance.
+        </p>
+
+        <p>
+            We offer beautiful scrunchies, hair accessories and
+            comfortable sleepwear to make everyday life special.
+        </p>
+
+        <p>
+            Our aim is to bring beauty and comfort together.
+        </p>
+
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section id="reviews">
+
+        <h2>Customer Reviews</h2>
+
+        <p>Sample reviews for website demonstration.</p>
+
+        <div class="reviews">
+
+            <div class="review-card">
+                <h3>★★★★★</h3>
+                <p>"Beautiful products and lovely designs."</p>
+                <h4>Sample Customer</h4>
+            </div>
+
+            <div class="review-card">
+                <h3>★★★★★</h3>
+                <p>"I love the comfortable and elegant collection."</p>
+                <h4>Sample Customer</h4>
+            </div>
+
+            <div class="review-card">
+                <h3>★★★★★</h3>
+                <p>"Such pretty accessories!"</p>
+                <h4>Sample Customer</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+
+    <section id="cart">
+
+        <h2>Your Shopping Cart 🛍️</h2>
+
+        <p>Review your selected products below.</p>
+
+        <div id="cart-items">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <h3 id="cart-count">0</h3>
+
+        <h3 id="cart-total">Total: Rs. 0</h3>
+
+        <button onclick="clearCart()">
+            Clear Cart
+        </button>
+
+        <p>
+            <a href="#checkout">Proceed to Checkout</a>
+        </p>
+
+    </section>
+
+
+    <!-- CHECKOUT -->
+
+    <section id="checkout">
+
+        <h2>Checkout</h2>
+
+        <p>Enter your details to complete the demo checkout.</p>
+
+        <h3>Order Total: <span id="checkout-total">Rs. 0</span></h3>
+
+        <form id="checkout-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Your Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <input
+                type="text"
+                id="customer-city"
+                placeholder="Your City"
+                required
+            >
+
+            <textarea
+                id="customer-address"
+                placeholder="Your Complete Address"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Place Demo Order
+            </button>
+
+        </form>
+
+        <p>
+            This is a demonstration checkout. No real order or payment
+            will be processed.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
     <section id="contact">
 
         <h2>Contact Us</h2>
 
-        <p>Contact us for orders and inquiries.</p>
+        <p>We would love to hear from you!</p>
 
-        <a href="https://www.instagram.com/">
-            Visit Instagram
-        </a>
+        <p>Email: rosegallery@example.com</p>
+
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/" target="_blank">
+                Visit Instagram
+            </a>
+        </p>
 
     </section>
 
-<!-- Footer -->
 
-<footer class="footer">
+    <!-- FOOTER -->
 
-    <h3>Rose Gallery</h3>
+    <footer class="footer">
 
-    <p>Your little world of comfort and beauty.</p>
+        <h3>🌹 Rose Gallery</h3>
 
-    <p>© 2026 Rose Gallery. All Rights Reserved.</p>
+        <p>Your little world of comfort and beauty.</p>
 
-    <a href="https://www.instagram.com/">Follow us on Instagram</a>
+        <p>Thank you for visiting our store.</p>
 
-</footer>
+        <p>© 2026 Rose Gallery. All Rights Reserved.</p>
 
-<!-- Back to Top Button -->
+    </footer>
 
-<button id="top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-    Back to Top ↑
-</button>
 
+    <!-- BACK TO TOP -->
+
+    <button
+        id="top-button"
+        onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+    >
+        Back to Top ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
 
     <script src="script.js"></script>
 
 </body>
 </html>
-     
